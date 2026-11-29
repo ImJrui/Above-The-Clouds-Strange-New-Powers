@@ -1,4 +1,4 @@
-# Agent-generated working files; see AGENTS.md.
-/art/
-/doc/
-/docs/
+# Agent-generated working directories (see AGENTS.md).
+/.art/
+/.doc/
+/.docs/
