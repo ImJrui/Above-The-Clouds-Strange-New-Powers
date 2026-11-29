@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Let's put a few oincs in! We can shake it like a little bell.", CN = "我们放几枚咕噜币进去吧！摇一摇准跟小铃铛一样响。"}),
 		VORTEXEYE = en_zh({EN = "Just the one eye? It can borrow some of ours if it likes.", CN = "它只有一只眼睛？它要是愿意，可以跟我们借几只呀。"}),
 		SEEDOFRUIN = en_zh({EN = "If we use this seed to put the anthill back the way it was, will the ants notice?", CN = "我们用这颗种子把蚁丘变回原样，蚂蚁们会发现吗？"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Could we look at the high shelves too? We promise not to climb on anything!", CN = "上头的架子也让我们瞧瞧好吗？我们保证不爬上去！"}),

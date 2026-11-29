@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "THIS PIG STORES OINCS WITHOUT MAKING SMALL TALK. EXCELLENT", CN = "这头猪只管存咕噜币，还不跟我闲聊。很好"}),
 		VORTEXEYE = en_zh({EN = "AN UNBLINKING STONE EYE. FINALLY, A WORTHY OPPONENT", CN = "一只不眨的石眼。总算遇到瞪眼的对手了"}),
 		SEEDOFRUIN = en_zh({EN = "A RESET BUTTON FOR RUINS. EVEN THE ANTS HAVE ONE", CN = "遗迹可以重置。连蚁丘都有重置键"}),
 		SKYWORTHY_SHOP = en_zh({EN = "THREE ROOMS TO EXTRACT COINS FROM ONE CUSTOMER", CN = "开了三间铺面，就为了赚我几枚咕噜币"}),

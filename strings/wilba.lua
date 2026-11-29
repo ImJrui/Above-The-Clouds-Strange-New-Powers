@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "BEHOLD THE ROYAL TREASURY! WILBA SAVETH FOR SWEETIES!", CN = "本公主宣布，这是皇家宝库！攒够钱就去买糖！"}),
 		VORTEXEYE = en_zh({EN = "WHO TAUGHT THE MOON ROCK TO STARE? 'TIS RUDE!", CN = "谁教这块月岩瞪人的？真没规矩！"}),
 		SEEDOFRUIN = en_zh({EN = "UP, OLD RUIN WALLS! THIS LITTLE SEED COMMANDS IT!", CN = "小种子一声令下，遗迹的墙又站起来啦！"}),
 		SKYWORTHY_SHOP = en_zh({EN = "THREE ROOMS O' WARES! WHERE BE THE SWEETIES?", CN = "三间屋子全是货！哪间卖糖呀？"}),

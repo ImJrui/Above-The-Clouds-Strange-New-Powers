@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Once I've saved enough, I'll take a day off. Oh, I was doing that anyway.", CN = "等攒够了钱，我就给自己放一天假。哦，我今天本来就在放假。"}),
 		VORTEXEYE = en_zh({EN = "Hey, moon rock. Kinda weird having you watch me nap.", CN = "嘿，月岩。你这么盯着，我打个盹都怪别扭的。"}),
 		SEEDOFRUIN = en_zh({EN = "One seed puts the whole anthill back? Take the afternoon off, little ants.", CN = "一颗种子就能让蚁丘恢复原样？小蚂蚁们，下午歇着吧。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "There's gotta be somewhere to put my feet up in a shop this big.", CN = "店这么大，总有个地方能让我坐下歇歇脚吧？"}),

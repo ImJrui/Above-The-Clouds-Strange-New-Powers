@@ -9,7 +9,7 @@ return {
 		PORKLANDREBALANCE_WALTERAIMEDSHOT = en_zh({EN = "Aim At", CN = "瞄准"}),
 	},
 	NAMES = {
-		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Piggy Bank", CN = "咕噜币存钱罐"}),
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Piggy Bank", CN = "储蓄罐"}),
 		VORTEXEYE = en_zh({EN = "Vortex Eye", CN = "漩涡之眼"}),
 		WX78MODULE_PORKLANDREBALANCE_FAN = en_zh({EN = "Convection Circuit", CN = "对流电路"}),
 		WX78MODULE_PORKLANDREBALANCE_FILTER = en_zh({EN = "Purifying Circuit", CN = "净化电路"}),
@@ -43,7 +43,7 @@ return {
 		PORTAL = en_zh({EN = "Florid Postern", CN = "绚丽之门"}),
 	},
 	RECIPE_DESC = {
-		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Keep your oincs together.", CN = "把咕噜币收在一起。"}),
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Six slots just for your oincs.", CN = "六个格子，专门装咕噜币。"}),
 		WX78MODULE_PORKLANDREBALANCE_FAN = en_zh({EN = "Blow that fog away!", CN = "把雾吹散！"}),
 		WX78MODULE_PORKLANDREBALANCE_FILTER = en_zh({EN = "Even a soulless automaton requires a filter.", CN = "即使是没有灵魂的机器也需要过滤器。"}),
 		SEEDOFRUIN = en_zh({EN = "It all started with a small seed...", CN = "好久以前，一切都像这只小混沌"}),

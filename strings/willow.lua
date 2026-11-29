@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "I'll save up for something good. Something flammable.", CN = "我先攒点钱，买点好东西。最好是能点着的。"}),
 		VORTEXEYE = en_zh({EN = "Hey, I can see my flame in its pupil. Hold still, eyeball!", CN = "嘿，它瞳孔里映着我的火苗。眼珠子，别动！"}),
 		SEEDOFRUIN = en_zh({EN = "I wreck the ruins, this puts 'em back. I like this seed.", CN = "有这颗种子，遗迹砸坏了也能变回原样。嘿，我喜欢！"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms! Bet the pigs keep the good stuff in the last one.", CN = "三间屋子！我敢打赌，那帮猪把好东西都藏在最里头了。"}),

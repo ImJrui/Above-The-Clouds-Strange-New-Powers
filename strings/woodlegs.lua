@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Aye, a treasure chest small enough fer me pocket. Hands off, ye lot!", CN = "能揣兜里的小宝箱！喂，你们谁也别伸手啊！"}),
 		VORTEXEYE = en_zh({EN = "One eye on me gold. Face the wall, moon rock.", CN = "就一只眼，还盯着俺的金子。月岩，朝墙看！"}),
 		SEEDOFRUIN = en_zh({EN = "This puts the old ruins back in shipshape? Fetch me loot sack!", CN = "这颗籽能把老遗迹整回原样？快把俺的财宝袋拿来！"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three holds full o' cargo, an' the pigs charge fer every bit.", CN = "满满三舱货，这帮猪一件都不肯白给。"}),

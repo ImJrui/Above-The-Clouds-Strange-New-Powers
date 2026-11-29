@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "I still save enough for both of us, Abigail.", CN = "阿比盖尔，我攒钱的时候，总会把你那份也算进去。"}),
 		VORTEXEYE = en_zh({EN = "A stone eye with no lid. It can never close, even for a moment.", CN = "这只石眼连眼皮都没刻。想闭一会儿也闭不上。"}),
 		SEEDOFRUIN = en_zh({EN = "One little seed, and the ruins get a second chance. I envy them.", CN = "只要这么一粒种子，整座遗迹就能恢复原样。真让人羡慕。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms of things their owners could bear to part with.", CN = "整整三间屋子，装的都是主人舍得卖掉的东西。"}),

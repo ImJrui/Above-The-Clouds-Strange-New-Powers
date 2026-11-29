@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Sort the oincs by denomination, dear. It's much easier to count them that way.", CN = "亲爱的，咕噜币按面额分开放，数起来就不容易出错了。"}),
 		VORTEXEYE = en_zh({EN = "A moon rock idol. The sculptor took particular care over the iris.", CN = "月岩雕成的眼睛。瞧，连虹膜的纹路都刻出来了。"}),
 		SEEDOFRUIN = en_zh({EN = "It restores whole ruins. Quite a lot of history to fit in a seed.", CN = "整座遗迹都能复原。这一粒种子里，竟容得下这么多历史。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "I see they've classified the wares. Now if only they'd label the rooms.", CN = "看来他们已经把商品分了类。要是肯给各间屋子也挂个牌子就好了。"}),

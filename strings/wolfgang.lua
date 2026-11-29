@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Put in more oincs! Wolfgang can still lift it with one hand!", CN = "再多存点咕噜币！沃尔夫冈还能单手举起来呢！"}),
 		VORTEXEYE = en_zh({EN = "Is moon rock watching? Wolfgang better stick chest out.", CN = "那只石眼在看沃尔夫冈？那得把胸挺起来！"}),
 		SEEDOFRUIN = en_zh({EN = "Little seed can rebuild whole anthill? Would take Wolfgang many shovels.", CN = "小种子能重建整个蚁丘？换沃尔夫冈来，得挖坏好几把铲子。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms of shopping? Good thing you brought man with big arms!", CN = "三间屋子都要逛？尽管买，沃尔夫冈帮你们扛！"}),
