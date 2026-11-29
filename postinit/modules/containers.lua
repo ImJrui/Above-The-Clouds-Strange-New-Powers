@@ -23,13 +23,16 @@ for y = 0, 2 do
     end
 end
 
-local function IsOinc(_, item)
-    return item.prefab == "oinc" or item.prefab == "oinc10" or item.prefab == "oinc100"
+local function IsCoin(_, item)
+    return item.prefab == "oinc"
+        or item.prefab == "oinc10"
+        or item.prefab == "oinc100"
+        or item.prefab == "dubloon"
 end
 
 params.plreb_oinc_piggy_bank = {
     widget = widget,
     type = "chest",
-    itemtestfn = IsOinc,
-    priorityfn = IsOinc,
+    itemtestfn = IsCoin,
+    priorityfn = IsCoin,
 }
