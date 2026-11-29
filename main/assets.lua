@@ -17,6 +17,7 @@ PrefabFiles = {
 	"plrebalance_planted_tree",
 	"tuber_tree_sapling",
 	"nettle_sapling",
+	"plreb_oinc_piggy_bank",
 }
 
 Assets = {

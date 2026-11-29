@@ -351,6 +351,11 @@ msgctxt "STRINGS.NAMES.NETTLE_SAPLING_ITEM"
 msgid "Nettle Seeds"
 msgstr ""
 
+#. STRINGS.NAMES.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.NAMES.PLREB_OINC_PIGGY_BANK"
+msgid "Piggy Bank"
+msgstr ""
+
 #. STRINGS.NAMES.PIG_SHOP_SKYWORTHY
 msgctxt "STRINGS.NAMES.PIG_SHOP_SKYWORTHY"
 msgid "Skyworthy Shop"
@@ -404,6 +409,11 @@ msgstr ""
 #. STRINGS.RECIPE_DESC.SLINGSHOTAMMO_SHADOW
 msgctxt "STRINGS.RECIPE_DESC.SLINGSHOTAMMO_SHADOW"
 msgid "Summon tentacles from the ancient past."
+msgstr ""
+
+#. STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK"
+msgid "Six slots just for your oincs."
 msgstr ""
 
 #. STRINGS.RECIPE_DESC.SKYWORTHY_SHOP
@@ -514,6 +524,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.PIG_SHOP_SKYWORTHY
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PIG_SHOP_SKYWORTHY"
 msgid "My pockets held considerably more money on the way in."
+msgstr ""
+
+#. STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "An experiment! One oinc a day. Let's see how long I can go without taking one out."
 msgstr ""
 
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.SKYWORTHY
@@ -644,6 +659,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Crumbly soil, droopy leaves. Just add water!"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "One of each denomination, dropped separately. Let's see if I can tell them apart by ear."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.VORTEXEYE
@@ -796,6 +816,11 @@ msgctxt "STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Wilted already? I'll increase the water supply and take fresh readings."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WALANI.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Once I've saved enough, I'll take a day off. Oh, I was doing that anyway."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WALANI.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.VORTEXEYE"
 msgid "Hey, moon rock. Kinda weird having you watch me nap."
@@ -944,6 +969,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WALANI.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Another splash? Yeah, I got you."
+msgstr ""
+
+#. STRINGS.CHARACTERS.WALTER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "This'll hold our emergency oincs, Woby. Yes, running out of treats counts."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VORTEXEYE
@@ -1096,6 +1126,11 @@ msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Hang on, I packed water! Knew I'd need it."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WANDA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll put these oincs away for later. Wait, are they the ones I took out tomorrow?"
+msgstr ""
+
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.VORTEXEYE"
 msgid "I turned that stone eye to face the wall. Or was that the last one?"
@@ -1244,6 +1279,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "I watered it tomorrow, didn't I? Where's the can?"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WARLY.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "A little money for the market. I wouldn't want to miss a delivery of fresh ingredients."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VORTEXEYE
@@ -1396,6 +1436,11 @@ msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the nettle before I fill the pot."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Set aside the spoils! We shall have meat at the victory feast!"
+msgstr ""
+
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VORTEXEYE"
 msgid "A moonstone eye, wide as mine on opening night."
@@ -1544,6 +1589,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the parched little warrior!"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "A tidy little vault. I could do without the snout."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VORTEXEYE
@@ -1696,6 +1746,11 @@ msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The nettle is wilting. Where did I put the watering can?"
 msgstr ""
 
+#. STRINGS.CHARACTERS.WEBBER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Let's put a few oincs in! We can shake it like a little bell."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.VORTEXEYE"
 msgid "Just the one eye? It can borrow some of ours if it likes."
@@ -1844,6 +1899,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Let's give the roots another drink. We can carry the can together."
+msgstr ""
+
+#. STRINGS.CHARACTERS.WENDY.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I still save enough for both of us, Abigail."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.VORTEXEYE
@@ -1996,6 +2056,11 @@ msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The soil crumbles at a touch. I'll fetch you some water."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WHEELER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll keep my oincs in here. No fun chasing loose change when the balloon tips."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WHEELER.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.VORTEXEYE"
 msgid "A second pair of eyes for the cockpit. Well, half a pair."
@@ -2144,6 +2209,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WHEELER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Still dry? Good thing I packed water for two."
+msgstr ""
+
+#. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Sort the oincs by denomination, dear. It's much easier to count them that way."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VORTEXEYE
@@ -2296,6 +2366,11 @@ msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The soil has dried out again. A little more water, please."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WILBA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "BEHOLD THE ROYAL TREASURY! WILBA SAVETH FOR SWEETIES!"
+msgstr ""
+
 #. STRINGS.CHARACTERS.WILBA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.VORTEXEYE"
 msgid "WHO TAUGHT THE MOON ROCK TO STARE? 'TIS RUDE!"
@@ -2444,6 +2519,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WILBA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "ANOTHER DRINK FOR THE LITTLE GREEN LADY!"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WILLOW.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll save up for something good. Something flammable."
 msgstr ""
 
 #. STRINGS.CHARACTERS.WILLOW.DESCRIBE.VORTEXEYE
@@ -2596,6 +2676,11 @@ msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Even I think that's too dry. Where'd I leave the watering can?"
 msgstr ""
 
+#. STRINGS.CHARACTERS.WINONA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Loose oincs and spare screws feel the same in my pocket. Better give the money its own spot."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VORTEXEYE"
 msgid "Who carved that eye? I'd hate to have it for a shift boss."
@@ -2744,6 +2829,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Dry again? Pass me the watering can."
+msgstr ""
+
+#. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Put in more oincs! Wolfgang can still lift it with one hand!"
 msgstr ""
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VORTEXEYE
@@ -2896,6 +2986,11 @@ msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Little nettle is thirsty! Fill watering can right up. Wolfgang can lift it!"
 msgstr ""
 
+#. STRINGS.CHARACTERS.WOODIE.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll keep my oincs in here, Lucy. No more fishin' them out from under the woodpile."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VORTEXEYE"
 msgid "Looks like a knot in a log. Still don't like it eyeballin' me."
@@ -3044,6 +3139,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Soil's dry. Got a drop left in my canteen for this nettle."
+msgstr ""
+
+#. STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Aye, a treasure chest small enough fer me pocket. Hands off, ye lot!"
 msgstr ""
 
 #. STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.VORTEXEYE
@@ -3196,6 +3296,11 @@ msgctxt "STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Dry as ship's biscuit. Another dipper o' water, mate."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Shiny oincs live in little pig. Beans live in pod. All got a home."
+msgstr ""
+
 #. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.VORTEXEYE"
 msgid "Moon rock has eye. Hello in there!"
@@ -3344,6 +3449,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Leaves drooping. Bringing water!"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WORTOX.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I feed it an oinc and it gives me a clink. Is that how pigs talk now, do you think?"
 msgstr ""
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.VORTEXEYE
@@ -3496,6 +3606,11 @@ msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the nettle! I'll pour at the end that can't sting."
 msgstr ""
 
+#. STRINGS.CHARACTERS.WURT.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Me can trust this pig with my oincs. It can't run off with them!"
+msgstr ""
+
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.VORTEXEYE"
 msgid "Look like fishy eye. Me turn it so it can see pond."
@@ -3644,6 +3759,11 @@ msgstr ""
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Back in a bit, nettle! Getting you a whole bucket!"
+msgstr ""
+
+#. STRINGS.CHARACTERS.WX78.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "THIS PIG STORES OINCS WITHOUT MAKING SMALL TALK. EXCELLENT"
 msgstr ""
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.VORTEXEYE

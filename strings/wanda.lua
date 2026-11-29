@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "I'll put these oincs away for later. Wait, are they the ones I took out tomorrow?", CN = "这几枚咕噜币先存着……等等，我是不是从明天的罐子里拿的？"}),
 		VORTEXEYE = en_zh({EN = "I turned that stone eye to face the wall. Or was that the last one?", CN = "我明明把这只石眼转过去对着墙了。等等，难道转的是上一只？"}),
 		SEEDOFRUIN = en_zh({EN = "Even that stair I broke on the way out? Oh, I do hope it remembers that stair.", CN = "这粒种子能修好遗迹？希望我踩塌的那级台阶也能修好。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms. I've been through four. Oh, that's the entrance again.", CN = "才三间屋，我怎么逛了四间？噢，这间是我刚进来的那间。"}),

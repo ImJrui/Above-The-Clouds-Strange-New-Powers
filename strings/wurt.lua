@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Me can trust this pig with my oincs. It can't run off with them!", CN = "咕噜币就交给这只小猪啦。它又不会拿了钱就跑！"}),
 		VORTEXEYE = en_zh({EN = "Look like fishy eye. Me turn it so it can see pond.", CN = "长得像鱼眼睛。我把它转过来，给它看看池塘。"}),
 		SEEDOFRUIN = en_zh({EN = "It brings whole anthill back? Even the bitey ones?", CN = "这颗种子能把整座蚁丘变回来？连那些咬人的蚂蚁也回来？"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Pigfolk need three rooms to sell stuff? Bet one just for snacks.", CN = "猪人卖东西要占三间屋？肯定有一间专门藏零嘴。"}),

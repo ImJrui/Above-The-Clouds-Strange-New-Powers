@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Set aside the spoils! We shall have meat at the victory feast!", CN = "收好战利品！等打赢了，咱们买肉办一场庆功宴！"}),
 		VORTEXEYE = en_zh({EN = "A moonstone eye, wide as mine on opening night.", CN = "首演那晚，我的眼睛也瞪得跟这只石眼一样圆！"}),
 		SEEDOFRUIN = en_zh({EN = "From such a speck the fallen halls shall rise again!", CN = "这么小一粒种子，就能让倒塌的遗迹重新立起来！"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Where are the shields? Thou hast given the hats a whole wall!", CN = "店家，盾牌呢？帽子倒是挂了整整一面墙！"}),

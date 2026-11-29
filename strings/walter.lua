@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "This'll hold our emergency oincs, Woby. Yes, running out of treats counts.", CN = "沃比，咱们应急的咕噜币就放这儿。零食吃光也算紧急情况哦！"}),
 		VORTEXEYE = en_zh({EN = "When the last camper looked away, the stone eye... Hey! Who turned it to face me?", CN = "最后一个队员一转身，那只石眼就……哎？谁把它转过来对着我了？"}),
 		SEEDOFRUIN = en_zh({EN = "If this grows the ruins back, I'll have to draw my map in pencil.", CN = "要是这颗种子能让遗迹恢复原样，地图可得用铅笔画，方便改！"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Woby sniffed out the shop. Now she wants to sniff all three rooms.", CN = "沃比闻着味儿找到了这家店。现在她要把三间屋子挨个儿闻一遍！"}),

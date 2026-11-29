@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Shiny oincs live in little pig. Beans live in pod. All got a home.", CN = "咕噜币住在小猪肚里。豆子住在豆荚里。都有家啦。"}),
 		VORTEXEYE = en_zh({EN = "Moon rock has eye. Hello in there!", CN = "月岩上有只眼睛。你好！里面有人吗？"}),
 		SEEDOFRUIN = en_zh({EN = "Stone rooms grow back? Funny seed.", CN = "这颗种子能让石头房子长回来？真怪。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms. Pig smell in all three.", CN = "三间屋。间间都有小猪味。"}),

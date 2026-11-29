@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "A tidy little vault. I could do without the snout.", CN = "当个小金库倒挺合适。就是这猪鼻子有点碍眼。"}),
 		VORTEXEYE = en_zh({EN = "An audience of one, carved in moon rock. What a chilly reception.", CN = "唯一的观众是月岩雕的。难怪冷场。"}),
 		SEEDOFRUIN = en_zh({EN = "I clear the ruins, and this puts them back. Typical.", CN = "我才清完整座遗迹，一颗种子就能把它变回原样。真体贴。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three salesrooms, and I can still hear the same pig.", CN = "这店有三间屋。躲进哪一间，都听得见那头猪的嗓门。"}),

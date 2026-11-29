@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "A little money for the market. I wouldn't want to miss a delivery of fresh ingredients.", CN = "先攒点买菜钱。哪天店里有新鲜食材，我可不想错过。"}),
 		VORTEXEYE = en_zh({EN = "Even carved in stone, I know that look. Too much salt?", CN = "刻在石头上我也认得这眼神。盐放多了？"}),
 		SEEDOFRUIN = en_zh({EN = "A whole ruin from one seed? And I thought my sourdough starter was lively.", CN = "一粒种子就能让整座遗迹重现？我养的那罐酵种可没这么大本事。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms to shop in. Now, where did I smell cinnamon?", CN = "这家店有三间屋子呢。刚才的肉桂香是从哪间飘来的？"}),

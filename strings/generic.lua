@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "An experiment! One oinc a day. Let's see how long I can go without taking one out.", CN = "做个实验。每天存一枚咕噜币，看我能忍几天不往外拿。"}),
 		VORTEXEYE = en_zh({EN = "I walked all the way around it. Now which of us was the observer?", CN = "我绕着这只石眼走了一圈。奇怪，怎么觉得它也在观察我？"}),
 		SEEDOFRUIN = en_zh({EN = "Most seeds want a flowerpot. This one wants the mouth of a ruin.", CN = "普通种子找花盆。这颗倒好，得给它找个遗迹入口。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "My pockets held considerably more money on the way in.", CN = "进店前钱袋还挺沉的。逛了一圈，怎么就瘪了？"}),

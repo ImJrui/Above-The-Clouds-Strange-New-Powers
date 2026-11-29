@@ -355,6 +355,11 @@ msgctxt "STRINGS.NAMES.NETTLE_SAPLING_ITEM"
 msgid "Nettle Seeds"
 msgstr "荨麻籽"
 
+#. STRINGS.NAMES.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.NAMES.PLREB_OINC_PIGGY_BANK"
+msgid "Piggy Bank"
+msgstr "储蓄罐"
+
 #. STRINGS.NAMES.PIG_SHOP_SKYWORTHY
 msgctxt "STRINGS.NAMES.PIG_SHOP_SKYWORTHY"
 msgid "Skyworthy Shop"
@@ -409,6 +414,11 @@ msgstr "即使是没有灵魂的机器也需要过滤器。"
 msgctxt "STRINGS.RECIPE_DESC.SLINGSHOTAMMO_SHADOW"
 msgid "Summon tentacles from the ancient past."
 msgstr "召唤远古时代的触手"
+
+#. STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK"
+msgid "Six slots just for your oincs."
+msgstr "六个格子，专门装咕噜币。"
 
 #. STRINGS.RECIPE_DESC.SKYWORTHY_SHOP
 msgctxt "STRINGS.RECIPE_DESC.SKYWORTHY_SHOP"
@@ -519,6 +529,11 @@ msgstr "进店前钱袋还挺沉的。逛了一圈，怎么就瘪了？"
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PIG_SHOP_SKYWORTHY"
 msgid "My pockets held considerably more money on the way in."
 msgstr "进店前钱袋还挺沉的。逛了一圈，怎么就瘪了？"
+
+#. STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "An experiment! One oinc a day. Let's see how long I can go without taking one out."
+msgstr "做个实验。每天存一枚咕噜币，看我能忍几天不往外拿。"
 
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.SKYWORTHY
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.SKYWORTHY"
@@ -649,6 +664,11 @@ msgstr "我在哪儿见过长成的荨麻来着？对，雨林里！"
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Crumbly soil, droopy leaves. Just add water!"
 msgstr "土干得一碰就散，叶子也蔫了。得浇水！"
+
+#. STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "One of each denomination, dropped separately. Let's see if I can tell them apart by ear."
+msgstr "三种咕噜币，各放一枚试试。看我能不能光凭响声就分出来。"
 
 #. STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.VORTEXEYE"
@@ -800,6 +820,11 @@ msgctxt "STRINGS.CHARACTERS.WAGSTAFF.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Wilted already? I'll increase the water supply and take fresh readings."
 msgstr "这就蔫了？我得多浇点水，再量量它长了多少。"
 
+#. STRINGS.CHARACTERS.WALANI.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Once I've saved enough, I'll take a day off. Oh, I was doing that anyway."
+msgstr "等攒够了钱，我就给自己放一天假。哦，我今天本来就在放假。"
+
 #. STRINGS.CHARACTERS.WALANI.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.VORTEXEYE"
 msgid "Hey, moon rock. Kinda weird having you watch me nap."
@@ -949,6 +974,11 @@ msgstr "换块雨林的土吧，小荨麻。你在那儿才长得好。"
 msgctxt "STRINGS.CHARACTERS.WALANI.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Another splash? Yeah, I got you."
 msgstr "再来点水？行，给你浇上。"
+
+#. STRINGS.CHARACTERS.WALTER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "This'll hold our emergency oincs, Woby. Yes, running out of treats counts."
+msgstr "沃比，咱们应急的咕噜币就放这儿。零食吃光也算紧急情况哦！"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.VORTEXEYE"
@@ -1100,6 +1130,11 @@ msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Hang on, I packed water! Knew I'd need it."
 msgstr "这棵荨麻该浇水啦。看，我就说带上水壶有用吧！"
 
+#. STRINGS.CHARACTERS.WANDA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll put these oincs away for later. Wait, are they the ones I took out tomorrow?"
+msgstr "这几枚咕噜币先存着……等等，我是不是从明天的罐子里拿的？"
+
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.VORTEXEYE"
 msgid "I turned that stone eye to face the wall. Or was that the last one?"
@@ -1249,6 +1284,11 @@ msgstr "雨林地皮！怎么每次都是种下去才想起来？"
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "I watered it tomorrow, didn't I? Where's the can?"
 msgstr "我不是浇过水了吗？哦，那是明天的事。水壶呢？"
+
+#. STRINGS.CHARACTERS.WARLY.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "A little money for the market. I wouldn't want to miss a delivery of fresh ingredients."
+msgstr "先攒点买菜钱。哪天店里有新鲜食材，我可不想错过。"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VORTEXEYE"
@@ -1400,6 +1440,11 @@ msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the nettle before I fill the pot."
 msgstr "锅里一会儿再添水，先给这棵荨麻浇一瓢。"
 
+#. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Set aside the spoils! We shall have meat at the victory feast!"
+msgstr "收好战利品！等打赢了，咱们买肉办一场庆功宴！"
+
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VORTEXEYE"
 msgid "A moonstone eye, wide as mine on opening night."
@@ -1549,6 +1594,11 @@ msgstr "小荨麻，给你换个阵地！咱们去雨林里扎根。"
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the parched little warrior!"
 msgstr "土都干了。给这位小勇士浇点水！"
+
+#. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "A tidy little vault. I could do without the snout."
+msgstr "当个小金库倒挺合适。就是这猪鼻子有点碍眼。"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VORTEXEYE"
@@ -1700,6 +1750,11 @@ msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The nettle is wilting. Where did I put the watering can?"
 msgstr "荨麻蔫了。我把洒水壶搁哪儿了？"
 
+#. STRINGS.CHARACTERS.WEBBER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Let's put a few oincs in! We can shake it like a little bell."
+msgstr "我们放几枚咕噜币进去吧！摇一摇准跟小铃铛一样响。"
+
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.VORTEXEYE"
 msgid "Just the one eye? It can borrow some of ours if it likes."
@@ -1849,6 +1904,11 @@ msgstr "哎呀，土弄错了！小荨麻，我们给你换点雨林里的土，
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Let's give the roots another drink. We can carry the can together."
 msgstr "土都干啦！我们一起去提水壶，再给小苗浇点水吧。"
+
+#. STRINGS.CHARACTERS.WENDY.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I still save enough for both of us, Abigail."
+msgstr "阿比盖尔，我攒钱的时候，总会把你那份也算进去。"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.VORTEXEYE"
@@ -2000,6 +2060,11 @@ msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The soil crumbles at a touch. I'll fetch you some water."
 msgstr "土一碰就碎了。我去给你取点水。"
 
+#. STRINGS.CHARACTERS.WHEELER.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll keep my oincs in here. No fun chasing loose change when the balloon tips."
+msgstr "咕噜币都装这儿。气球一歪，我可不想趴在吊篮里捡钱！"
+
 #. STRINGS.CHARACTERS.WHEELER.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.VORTEXEYE"
 msgid "A second pair of eyes for the cockpit. Well, half a pair."
@@ -2149,6 +2214,11 @@ msgstr "下一站，雨林。那儿的土才适合这株荨麻。"
 msgctxt "STRINGS.CHARACTERS.WHEELER.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Still dry? Good thing I packed water for two."
 msgstr "土还干着？我带了两人份的水，正好分你一点。"
+
+#. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Sort the oincs by denomination, dear. It's much easier to count them that way."
+msgstr "亲爱的，咕噜币按面额分开放，数起来就不容易出错了。"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VORTEXEYE"
@@ -2300,6 +2370,11 @@ msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "The soil has dried out again. A little more water, please."
 msgstr "土又干了。请再浇一点水。"
 
+#. STRINGS.CHARACTERS.WILBA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "BEHOLD THE ROYAL TREASURY! WILBA SAVETH FOR SWEETIES!"
+msgstr "本公主宣布，这是皇家宝库！攒够钱就去买糖！"
+
 #. STRINGS.CHARACTERS.WILBA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.VORTEXEYE"
 msgid "WHO TAUGHT THE MOON ROCK TO STARE? 'TIS RUDE!"
@@ -2449,6 +2524,11 @@ msgstr "这株小荨麻想搬去雨林的泥地里。"
 msgctxt "STRINGS.CHARACTERS.WILBA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "ANOTHER DRINK FOR THE LITTLE GREEN LADY!"
 msgstr "小荨麻渴啦！快给这位绿裙小姑娘再倒点水！"
+
+#. STRINGS.CHARACTERS.WILLOW.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll save up for something good. Something flammable."
+msgstr "我先攒点钱，买点好东西。最好是能点着的。"
 
 #. STRINGS.CHARACTERS.WILLOW.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.VORTEXEYE"
@@ -2600,6 +2680,11 @@ msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Even I think that's too dry. Where'd I leave the watering can?"
 msgstr "连我都觉得这土太干了。我把浇水壶搁哪儿了？"
 
+#. STRINGS.CHARACTERS.WINONA.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Loose oincs and spare screws feel the same in my pocket. Better give the money its own spot."
+msgstr "咕噜币和螺丝揣在一块儿，伸手一摸准拿错。得，给钱找个单独的地方。"
+
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VORTEXEYE"
 msgid "Who carved that eye? I'd hate to have it for a shift boss."
@@ -2749,6 +2834,11 @@ msgstr "这块地不合用。给我找块雨林地皮来。"
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Dry again? Pass me the watering can."
 msgstr "又干啦？把浇水壶递我。"
+
+#. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Put in more oincs! Wolfgang can still lift it with one hand!"
+msgstr "再多存点咕噜币！沃尔夫冈还能单手举起来呢！"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VORTEXEYE"
@@ -2900,6 +2990,11 @@ msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Little nettle is thirsty! Fill watering can right up. Wolfgang can lift it!"
 msgstr "小荨麻渴坏了。把浇水壶装满，沃尔夫冈提得动！"
 
+#. STRINGS.CHARACTERS.WOODIE.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll keep my oincs in here, Lucy. No more fishin' them out from under the woodpile."
+msgstr "露西，把咕噜币放这儿，下回就不用趴到柴堆底下找了。"
+
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VORTEXEYE"
 msgid "Looks like a knot in a log. Still don't like it eyeballin' me."
@@ -3049,6 +3144,11 @@ msgstr "这棵荨麻该栽在雨林的地上。"
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Soil's dry. Got a drop left in my canteen for this nettle."
 msgstr "土都干了。我壶里还剩一口水，给这棵荨麻浇上吧。"
+
+#. STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Aye, a treasure chest small enough fer me pocket. Hands off, ye lot!"
+msgstr "能揣兜里的小宝箱！喂，你们谁也别伸手啊！"
 
 #. STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.VORTEXEYE"
@@ -3200,6 +3300,11 @@ msgctxt "STRINGS.CHARACTERS.WOODLEGS.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Dry as ship's biscuit. Another dipper o' water, mate."
 msgstr "干得跟船上的硬饼一样。伙计，再来一瓢水。"
 
+#. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Shiny oincs live in little pig. Beans live in pod. All got a home."
+msgstr "咕噜币住在小猪肚里。豆子住在豆荚里。都有家啦。"
+
 #. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.VORTEXEYE"
 msgid "Moon rock has eye. Hello in there!"
@@ -3349,6 +3454,11 @@ msgstr "想雨林的泥土了，朋友？"
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Leaves drooping. Bringing water!"
 msgstr "叶子耷拉了。渴了吧？我去拿水！"
+
+#. STRINGS.CHARACTERS.WORTOX.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I feed it an oinc and it gives me a clink. Is that how pigs talk now, do you think?"
+msgstr "喂它一枚咕噜币，它就叮当叫一声。咦，猪什么时候这么叫啦？"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.VORTEXEYE"
@@ -3500,6 +3610,11 @@ msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "A drink for the nettle! I'll pour at the end that can't sting."
 msgstr "来，给你的根浇点水。扎人的那头可别凑过来！"
 
+#. STRINGS.CHARACTERS.WURT.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "Me can trust this pig with my oincs. It can't run off with them!"
+msgstr "咕噜币就交给这只小猪啦。它又不会拿了钱就跑！"
+
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.VORTEXEYE"
 msgid "Look like fishy eye. Me turn it so it can see pond."
@@ -3649,6 +3764,11 @@ msgstr "荨麻喜欢雨林的土。我认得那味儿，去挖点来！"
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.NETTLE_SAPLING.WRONG_TOODRY"
 msgid "Back in a bit, nettle! Getting you a whole bucket!"
 msgstr "荨麻，等我一会儿！给你提一整桶水来！"
+
+#. STRINGS.CHARACTERS.WX78.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "THIS PIG STORES OINCS WITHOUT MAKING SMALL TALK. EXCELLENT"
+msgstr "这头猪只管存咕噜币，还不跟我闲聊。很好"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.VORTEXEYE
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.VORTEXEYE"

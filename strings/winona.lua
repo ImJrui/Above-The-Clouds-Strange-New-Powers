@@ -2,6 +2,7 @@ GLOBAL.setfenv(1, GLOBAL)
 
 return {
 	DESCRIBE = {
+		PLREB_OINC_PIGGY_BANK = en_zh({EN = "Loose oincs and spare screws feel the same in my pocket. Better give the money its own spot.", CN = "咕噜币和螺丝揣在一块儿，伸手一摸准拿错。得，给钱找个单独的地方。"}),
 		VORTEXEYE = en_zh({EN = "Who carved that eye? I'd hate to have it for a shift boss.", CN = "这眼睛谁雕的？要让它来监工，可真够我受的。"}),
 		SEEDOFRUIN = en_zh({EN = "Rebuild a whole ruin with that? There goes my overtime.", CN = "靠它就能重修整座遗迹？得，我的加班费泡汤了。"}),
 		SKYWORTHY_SHOP = en_zh({EN = "Three rooms of stock. Bet those pigs do some heavy liftin'.", CN = "三间屋的货都得搬进来。猪伙计们没少出力啊。"}),
