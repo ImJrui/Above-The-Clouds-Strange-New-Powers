@@ -355,6 +355,11 @@ msgctxt "STRINGS.NAMES.NETTLE_SAPLING_ITEM"
 msgid "Nettle Seeds"
 msgstr "荨麻籽"
 
+#. STRINGS.NAMES.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.NAMES.PLREB_OINC_PIGGY_BANK"
+msgid "Piggy Bank"
+msgstr "咕噜币存钱罐"
+
 #. STRINGS.NAMES.PIG_SHOP_SKYWORTHY
 msgctxt "STRINGS.NAMES.PIG_SHOP_SKYWORTHY"
 msgid "Skyworthy Shop"
@@ -409,6 +414,11 @@ msgstr "即使是没有灵魂的机器也需要过滤器。"
 msgctxt "STRINGS.RECIPE_DESC.SLINGSHOTAMMO_SHADOW"
 msgid "Summon tentacles from the ancient past."
 msgstr "召唤远古时代的触手"
+
+#. STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.RECIPE_DESC.PLREB_OINC_PIGGY_BANK"
+msgid "Keep your oincs together."
+msgstr "把咕噜币收在一起。"
 
 #. STRINGS.RECIPE_DESC.SKYWORTHY_SHOP
 msgctxt "STRINGS.RECIPE_DESC.SKYWORTHY_SHOP"
@@ -519,6 +529,11 @@ msgstr "进店前钱袋还挺沉的。逛了一圈，怎么就瘪了？"
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PIG_SHOP_SKYWORTHY"
 msgid "My pockets held considerably more money on the way in."
 msgstr "进店前钱袋还挺沉的。逛了一圈，怎么就瘪了？"
+
+#. STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK
+msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.PLREB_OINC_PIGGY_BANK"
+msgid "I'll save a few oincs for a rainy day."
+msgstr "先攒上几个咕噜币，以备不时之需。"
 
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.SKYWORTHY
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.SKYWORTHY"

@@ -34,5 +34,7 @@
         <Element name="slingshotammo_scrapfeather_hamlet.tex" u1="0.9375" u2="0.96875" v1="0.96875" v2="1"/>
         <Element name="tuber_tree_sapling.tex" u1="0.96875" u2="1" v1="0.96875" v2="1"/>
         <Element name="nettle_sapling_item.tex" u1="0" u2="0.03125" v1="0.9375" v2="0.96875"/>
+        <Element name="plreb_oinc_piggy_bank.tex" u1="0.0625" u2="0.09375" v1="0.9375" v2="0.96875"/>
+        <Element name="plreb_oinc_piggy_bank_slot.tex" u1="0.09375" u2="0.126953125" v1="0.935546875" v2="0.96875"/>
     </Elements>
 </Atlas>

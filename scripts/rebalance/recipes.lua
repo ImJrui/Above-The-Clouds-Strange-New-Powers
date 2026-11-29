@@ -11,6 +11,15 @@ GLOBAL.setfenv(1, GLOBAL)
 
 local TechTree = require("techtree")
 
+AddRecipe2("plreb_oinc_piggy_bank", {
+    Ingredient("pigskin", 1),
+    Ingredient("goldnugget", 2),
+    Ingredient("alloy", 1),
+}, TECH.SCIENCE_TWO, {
+    atlas = "images/hud/plrebalance_inventoryimages.xml",
+    image = "plreb_oinc_piggy_bank.tex",
+}, { "CONTAINERS" })
+
 local function SortRecipe(a, b, filter_name, offset)
     local filter = CRAFTING_FILTERS[filter_name]
     if filter and filter.recipes then

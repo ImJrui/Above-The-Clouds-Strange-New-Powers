@@ -113,6 +113,7 @@ local widget_posts = {
 }
 
 local module_posts = {
+    ["containers"] = "containers",
     ["components/aporkalypse"] = "aporkalypse", 
 }
 
@@ -149,6 +150,11 @@ function require(module_name, ...)
         modimport("postinit/modules/" .. module_posts[module_name])
     end
     return unpack(ret)
+end
+
+-- Above the Clouds may load containers before this require hook is installed.
+if package.loaded.containers ~= nil then
+    modimport("postinit/modules/" .. module_posts.containers)
 end
 
 modimport("postinit/shardindex")
