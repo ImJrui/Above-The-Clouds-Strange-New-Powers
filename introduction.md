@@ -140,12 +140,14 @@ There is a probability that additional events will occur at the wishing well.
 => Antiquities shop sells Tentaclespots and Empty Bottle , Produce Shop sells Carp, Florist Shop sells Pine Cone
 => Trawl Net can yield Empty Bottles and Salt Crystals.
 => [Added]Nettle Seeds. There is a 1% chance to obtain them when you harvest Nettle.
-=> The Grocer now buys vegetables. Price is affected by freshness: Yellow(Stale):Half Price, Red(Spoiled):1 Oinc
-Green(Fresh):Price list below:
-1 Oinc : Radish, Aloe, Carrot, Durian, Pomegranate, Watermelon, Corn, Eggplant
-2 Oincs: Pumpkin, Tomato
-3 Oincs: Potato, Onion, Garlic, Asparagus,
-5 Oincs: Dragon Fruit, Pepper
+=> The Grocer buys edible farm crops that have their own seeds. Stale crops sell for half the price, rounded down to a minimum of 1 Oinc. Spoiled crops sell for 1 Oinc.
+
+Default prices for fresh crops
+
+- Radish, Aloe, Carrot, Onion, and Watermelon sell for 1 Oinc each.
+- Corn, Tomato, Asparagus, Durian, and Pomegranate sell for 2 Oincs each.
+- Pumpkin, Eggplant, Potato, Garlic, and Pepper sell for 3 Oincs each.
+- Dragon Fruit sells for 4 Oincs.
 
 [h1]PART 11 Three-Shards Mode[/h1]
 => Enable the "Three-Shards Mode Beta" in the mod configuration and set up a Three-Shards Server, This will allow you to travel between the Hamlet and Forest worlds.
