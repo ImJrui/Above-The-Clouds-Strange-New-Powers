@@ -59,6 +59,7 @@ local prefab_posts = {
     "startingitems",
     "pigman_queen",
     "pigman_city",
+    "shop_buyer",
     "portablespicer",
     -- "porkland",
     "world",
