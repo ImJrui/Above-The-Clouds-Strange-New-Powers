@@ -10,100 +10,99 @@ local STATIC_LAYOUTS_TO_LOOT_KEY = TREE_ROCK_DATA.STATIC_LAYOUTS_TO_LOOT_KEY
 local EXTRA_LOOT_MODIFIERS = TREE_ROCK_DATA.EXTRA_LOOT_MODIFIERS
 local AREA_MODIFIER_FNS = TREE_ROCK_DATA.AREA_MODIFIER_FNS
 
--- 雨林外面 (总权重 100)
-WEIGHTED_VINE_LOOT["WILD_RAINFOREST"] = {
-    ["weevole_carapace"]   = 15,    -- 15.00%
-    ["lightbulb"]          = 10,    -- 10.00%
-    ["rocks"]              = 25,    -- 25.00%
-    ["flint"]              = 25,    -- 25.00%
-    ["poop"]               = 20,    -- 20.00%
-    ["boneshard"]          = 5,     --  5.00%
-}
+-- 固定奖励的权重直接写百分数；矿物余量按石头:燧石=2:1，含硝石时按 2:1:1。
+local function WithMineralFill(pool, include_nitre)
+    local remaining = 100
+    for _, weight in pairs(pool) do
+        remaining = remaining - weight
+    end
 
--- 雨林深处 (总权重 85)
-WEIGHTED_VINE_LOOT["DEEP_RAINFOREST"] = {
-    ["silk"]               = 5,     --  5.88%
-    ["venus_stalk"]        = 5,     --  5.88%
-    ["lightbulb"]          = 10,    -- 11.76%
-    ["boneshard"]          = 5,     --  5.88%
-    ["rocks"]              = 30,    -- 35.29%
-    ["flint"]              = 30,    -- 35.29%
-}
+    local unit = remaining / (include_nitre and 4 or 3)
+    pool.rocks = 2 * unit
+    pool.flint = unit
+    if include_nitre then
+        pool.nitre = unit
+    end
+    return pool
+end
 
--- 彩绘沙地群系 (总权重 100)
-WEIGHTED_VINE_LOOT["PAINTED_SANDS"] = {
-    ["goldnugget"]         = 5,     --  5.00%
-    ["iron"]               = 10,    -- 10.00%
-    ["rocks"]              = 20,    -- 20.00%
-    ["nitre"]              = 15,    -- 15.00%
-    ["flint"]              = 20,    -- 20.00%
-    ["charcoal"]           = 20,    -- 20.00%
-    ["poop"]               = 10,    -- 10.00%
-}
+-- 混合地形（未知边缘、未知边缘二、二岛通道）；硝石维持原概率，木炭只占用石头和燧石的余量。
+WEIGHTED_VINE_LOOT["MIXED_TERRAIN"] = WithMineralFill({
+    poop = 15,
+    burr = 3,
+    weevole_carapace = 10,
+    boneshard = 5,
+    goldnugget = 2,
+    lightbulb = 2,
+    charcoal = 5,
+    nitre = 15.75,
+})
 
--- 平原群系（黄色地皮+爪棕榈树） (总权重 105)
-WEIGHTED_VINE_LOOT["PLAINS"] = {
-    ["weevole_carapace"]   = 25,    -- 23.81%
-    ["poop"]               = 25,    -- 23.81%
-    ["rocks"]              = 25,    -- 23.81%
-    ["flint"]              = 25,    -- 23.81%
-    ["boneshard"]          = 5,     --  4.76%
-}
+-- 普通雨林、雨林遗迹、荒野雨林
+WEIGHTED_VINE_LOOT["WILD_RAINFOREST"] = WithMineralFill({
+    poop = 10,
+    burr = 5,
+    weevole_carapace = 10,
+    lightbulb = 3,
+    boneshard = 5,
+})
 
--- 城镇 (总权重 99)
-WEIGHTED_VINE_LOOT["PIGTOPIA"] = {
-    ["oinc"]               = 20,    -- 20.20%
-    ["oinc10"]             = 5,     --  5.05%
-    ["oinc100"]            = 1,     --  1.01%
-    ["pigskin"]            = 3,     --  3.03%
-    ["poop"]               = 30,    -- 30.30%
-    ["rocks"]              = 20,    -- 20.20%
-    ["flint"]              = 20,    -- 20.20%
-}
+-- 茂密雨林、毒气雨林、蚁人雨林与深层遗迹
+WEIGHTED_VINE_LOOT["DEEP_RAINFOREST"] = WithMineralFill({
+    silk = 10,
+    venus_stalk = 5,
+    burr = 7.5,
+    vine = 10,
+    lightbulb = 3,
+})
 
--- 城市外围 (总权重 100)
-WEIGHTED_VINE_LOOT["EDGE_OF_PIGTOPIA"] = {
-    ["oinc"]               = 10,    -- 10.00%
-    ["pigskin"]            = 2,     --  2.00%
-    ["poop"]               = 35,    -- 35.00%
-    ["rocks"]              = 30,    -- 30.00%
-    ["flint"]              = 30,    -- 30.00%
-    ["boneshard"]          = 5,     --  5.00%
-}
+-- 彩绘沙地
+WEIGHTED_VINE_LOOT["PAINTED_SANDS"] = WithMineralFill({
+    charcoal = 10,
+    iron = 10,
+    goldnugget = 5,
+    feather_thunder = 5,
+}, true)
 
--- 混合地形 （起始出生地，有平原、浅雨林、彩绘沙等） (总权重 138)
-WEIGHTED_VINE_LOOT["MIXED_TERRAIN"] = {
-    ["weevole_carapace"]   = 15,    -- 10.87%
-    ["poop"]               = 20,    -- 14.49%
-    ["boneshard"]          = 5,     --  3.62%
-    ["goldnugget"]         = 3,     --  2.17%
-    ["iron"]               = 5,     --  3.62%
-    ["rocks"]              = 30,    -- 21.74%
-    ["nitre"]              = 15,    -- 10.87%
-    ["flint"]              = 30,    -- 21.74%
-    ["charcoal"]           = 15,    -- 10.87%
-}
+-- 平原、平原遗迹
+WEIGHTED_VINE_LOOT["PLAINS"] = WithMineralFill({
+    weevole_carapace = 15,
+    poop = 10,
+    boneshard = 3,
+})
 
--- BFB (总权重 75.25)
-WEIGHTED_VINE_LOOT["PINCALE"] = {
-    ["rocks"]              = 25,    -- 33.23%
-    ["nitre"]              = 20,    -- 26.58%
-    ["flint"]              = 25,    -- 33.23%
-    ["redgem"]             = 1.75,  --  2.33%
-    ["bluegem"]            = 1.75,  --  2.33%
-    ["purplegem"]          = 1.75,  --  2.33%
-}
+-- 猪城（含一岛首都和二岛女王城）
+WEIGHTED_VINE_LOOT["PIGTOPIA"] = WithMineralFill({
+    poop = 20,
+    oinc = 10,
+    oinc10 = 3,
+    pigskin = 2,
+    oinc100 = 1,
+})
 
--- 不老泉 (总权重 76)
-WEIGHTED_VINE_LOOT["PUGALISK_FOUNTAIN"] = {
-    ["weevole_carapace"]   = 15,    -- 19.74%
-    ["rocks"]              = 15,    -- 19.74%
-    ["flint"]              = 15,    -- 19.74%
-    ["boneshard"]          = 15,    -- 19.74%
-    ["poop"]               = 10,    -- 13.16%
-    ["redgem"]             = 3,     --  3.95%
-    ["bluegem"]            = 3,     --  3.95%
-}
+-- 城市外围（一、二岛耕地）
+WEIGHTED_VINE_LOOT["EDGE_OF_PIGTOPIA"] = WithMineralFill({
+    poop = 20,
+    oinc = 7.5,
+    pigskin = 2,
+    teatree_nut = 5,
+})
+
+-- 顶峰岛峰顶
+WEIGHTED_VINE_LOOT["PINCALE"] = WithMineralFill({
+    redgem = 2.5,
+    bluegem = 2.5,
+    purplegem = 2.5,
+}, true)
+
+-- 失落雨林（不老泉所在群系）
+WEIGHTED_VINE_LOOT["PUGALISK_FOUNTAIN"] = WithMineralFill({
+    weevole_carapace = 5,
+    boneshard = 10,
+    poop = 10,
+    redgem = 4,
+    bluegem = 4,
+})
 
 local TASKS = {
     -- 【一岛(主岛)】 锁 LOCKS.JUNGLE_DEPTH_1 / CIVILIZATION_1 / 2 / ISLAND_2
@@ -150,9 +149,14 @@ local TASKS = {
     ["wild_ancient_ruins"]          = "DEEP_RAINFOREST",             -- → 狂野古代遗迹群系 ✓
 }
 
-local override_symbols = {"oinc", "oinc10", "oinc100", "iron", "pigskin", "charcoal", "venus_stalk", "weevole_carapace"}
-for i = 1, #override_symbols do
-    VINE_LOOT_DATA[override_symbols[i]] = {build = "pl_swap_items", symbols = {"swap_" .. override_symbols[i]}}
+local reward_symbols = {
+    "oinc", "oinc10", "oinc100",
+    "weevole_carapace", "charcoal", "iron", "venus_stalk", "pigskin",
+    "feather_thunder", "vine", "burr", "teatree_nut",
+}
+
+for _, prefab in ipairs(reward_symbols) do
+    VINE_LOOT_DATA[prefab] = {build = "pl_swap_items", symbols = {"swap_" .. prefab}}
 end
 
 local ROOMS = {
