@@ -81,6 +81,7 @@ local prefab_posts = {
     "living_artifact",
     "wx78_moduledefs",
     "tree_rock_data",
+    "winona_battery_high",
     "player"
 }
 

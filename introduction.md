@@ -132,6 +132,7 @@ Wurt:
 
 Winona
 => unlock the recipe for Winbot(no need scan)
+=> The G.E.M.erator accepts Infused Iron and Magic Water. Infused Iron requires the same Lunar skill as Pure Brilliance and grants the same Lunar boost. Magic Water restores power like an Enlightened Shard and requires no skill.
 
 [h1]PART 9 Wishing Well Events[/h1]
 There is a probability that additional events will occur at the wishing well.

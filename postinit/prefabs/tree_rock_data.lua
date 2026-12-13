@@ -5,10 +5,6 @@ local TREE_ROCK_DATA = require("prefabs/tree_rock_data")
 local WEIGHTED_VINE_LOOT = TREE_ROCK_DATA.WEIGHTED_VINE_LOOT
 local VINE_LOOT_DATA = TREE_ROCK_DATA.VINE_LOOT_DATA
 local TASKS_TO_LOOT_KEY = TREE_ROCK_DATA.TASKS_TO_LOOT_KEY
-local ROOMS_TO_LOOT_KEY = TREE_ROCK_DATA.ROOMS_TO_LOOT_KEY
-local STATIC_LAYOUTS_TO_LOOT_KEY = TREE_ROCK_DATA.STATIC_LAYOUTS_TO_LOOT_KEY
-local EXTRA_LOOT_MODIFIERS = TREE_ROCK_DATA.EXTRA_LOOT_MODIFIERS
-local AREA_MODIFIER_FNS = TREE_ROCK_DATA.AREA_MODIFIER_FNS
 
 -- 固定奖励的权重直接写百分数；矿物余量按石头:燧石=2:1，含硝石时按 2:1:1。
 local function WithMineralFill(pool, include_nitre)
@@ -104,6 +100,7 @@ WEIGHTED_VINE_LOOT["PUGALISK_FOUNTAIN"] = WithMineralFill({
     bluegem = 4,
 })
 
+-- 只扩展任务地形，保留原版布局、房间的优先级和额外掉落修正。
 local TASKS = {
     -- 【一岛(主岛)】 锁 LOCKS.JUNGLE_DEPTH_1 / CIVILIZATION_1 / 2 / ISLAND_2
     ["Edge_of_the_unknown"]         = "MIXED_TERRAIN",               -- → 未知边缘群系 ✓
@@ -159,56 +156,6 @@ for _, prefab in ipairs(reward_symbols) do
     VINE_LOOT_DATA[prefab] = {build = "pl_swap_items", symbols = {"swap_" .. prefab}}
 end
 
-local ROOMS = {
-
-}
-
-local STATIC_LAYOUTS = {
-
-}
-
-local EXTRA_LOOT = {
-    --[[
-    ["WEB_CREEP"] = {
-        test_fn = function(inst)
-            return TheWorld.GroundCreep:OnCreep(inst.Transform:GetWorldPosition())
-        end,
-        loot = function(inst, currenttotalweight)
-            return {
-                ["silk"] = currenttotalweight * SILK_LOOT_MULTIPLIER,
-            }
-        end,
-    },
-    ]]
-}
-
-local AREA = {
-    --[[
-    ["VENT_AREA"] = function()
-        local riftspawner = TheWorld.components.riftspawner
-        if riftspawner and riftspawner:IsShadowPortalActive() then
-            return "VENT_AREA_SHADOW_RIFT"
-        end
-    end,
-    ]]
-}
-
-for k, v in pairs(TASKS) do
-    TASKS_TO_LOOT_KEY[k] = v
-end
-
-for k, v in pairs(ROOMS) do
-    ROOMS_TO_LOOT_KEY[k] = v
-end
-
-for k, v in pairs(STATIC_LAYOUTS) do
-    STATIC_LAYOUTS_TO_LOOT_KEY[k] = v
-end
-
-for k, v in pairs(EXTRA_LOOT) do
-    EXTRA_LOOT_MODIFIERS[k] = v
-end
-
-for k, v in pairs(AREA) do
-    AREA_MODIFIER_FNS[k] = v
+for task, loot_key in pairs(TASKS) do
+    TASKS_TO_LOOT_KEY[task] = loot_key
 end
