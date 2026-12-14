@@ -31,7 +31,6 @@ WEIGHTED_VINE_LOOT["MIXED_TERRAIN"] = WithMineralFill({
     goldnugget = 2,
     lightbulb = 2,
     charcoal = 5,
-    nitre = 15.75,
 })
 
 -- 普通雨林、雨林遗迹、荒野雨林
