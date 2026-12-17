@@ -98,6 +98,7 @@ local prefab_posts_skyworthy = { -- it takes effect when the 3 shards mode is en
 local multipleprefab_posts = {
     "deployable",
     "seeds",
+    "slingshotprojectile",
     "watersource",
     "trees",
 }
