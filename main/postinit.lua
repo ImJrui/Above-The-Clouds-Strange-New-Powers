@@ -91,7 +91,7 @@ local prefab_posts_skyworthy = { -- it takes effect when the 3 shards mode is en
     "interiorworkblank",
     "multiplayer_portal",
     "voidcloth_scythe",
-    "snowball",
+    -- "snowball",
     "porklandintro",
 }
 
