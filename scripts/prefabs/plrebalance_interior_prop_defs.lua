@@ -4,11 +4,12 @@ local PROP_DEFS = {}
 
 local EXIT_SHOP_SOUND = "dontstarve_DLC003/common/objects/store/door_close"
 
-local function Generate_Skyworthyshop_Rows(tab, rowstartX, rowstartY, rowdispX, rowdispY, columndispX, columndispY, numrows, numcolumns, pool, itemsold)
+local function Generate_Skyworthyshop_Rows(tab, rowstartX, rowstartY, rowdispX, rowdispY, columndispX, columndispY, numrows, numcolumns, pool, itemsold, indexoffset)
 	itemsold = itemsold or {} --in case nothing
+	indexoffset = indexoffset or 0
 	for i=1, numrows do
 		for j=1, numcolumns do
-			local index = (j - 1) * numrows + i
+			local index = indexoffset + (j - 1) * numrows + i
 			local item = itemsold[index]
 			tab[#tab + 1] = {name = "shop_buyer",x_offset = rowstartX + rowdispX * i + columndispX * j, z_offset = rowstartY + rowdispY * i + columndispY * j,
 				animation = pool[index],
@@ -70,6 +71,9 @@ local pool_skyworthy_shop_2 = {
 	"idle_marble_dome",
 	"idle_marble_dome",
 	"idle_cakestand_dome",
+	"idle_marblesilk",
+	"idle_marble_dome",
+	"idle_cakestand_dome",
 }
 		
 local pool_skyworthy_shop_2_items = {
@@ -80,6 +84,9 @@ local pool_skyworthy_shop_2_items = {
 	{ "greenstaff",             "pedestal_key", 1    },
 	{ "orangestaff",            "pedestal_key", 1    },
 	{ "opalstaff",              "waterdrop"   , 1    },
+	{ "ruinshat",               "pedestal_key", 1 },
+	{ "armorruins",             "pedestal_key", 1 },
+	{ "ruins_bat",              "pedestal_key", 1 },
 }
 		
 local pool_skyworthy_shop_3 = {
@@ -263,6 +270,7 @@ PROP_DEFS.skyworthy_shop_2 = function (depth, width, exterior_door_def)
 	}
 	GenerateRandomDecorFront(rv, skyworthy_shop_decors_front, -width / 3, width / 3, -depth / 2 + -0.001)
 	Generate_Skyworthyshop_Rows(rv, -1, -8, 0, 2.5, 0, 0, 7, 1, pool_skyworthy_shop_2, pool_skyworthy_shop_2_items)
+	Generate_Skyworthyshop_Rows(rv, 6, -14, 0, 6, 0, 0, 3, 1, pool_skyworthy_shop_2, pool_skyworthy_shop_2_items, 7)
 	return rv
 end
 
