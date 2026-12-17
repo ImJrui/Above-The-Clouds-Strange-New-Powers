@@ -71,9 +71,9 @@ local pool_skyworthy_shop_2 = {
 	"idle_marble_dome",
 	"idle_marble_dome",
 	"idle_cakestand_dome",
-	"idle_marblesilk",
-	"idle_marble_dome",
-	"idle_cakestand_dome",
+	"idle_globe_bar",
+	"idle_globe_bar",
+	"idle_globe_bar",
 }
 		
 local pool_skyworthy_shop_2_items = {
@@ -270,7 +270,7 @@ PROP_DEFS.skyworthy_shop_2 = function (depth, width, exterior_door_def)
 	}
 	GenerateRandomDecorFront(rv, skyworthy_shop_decors_front, -width / 3, width / 3, -depth / 2 + -0.001)
 	Generate_Skyworthyshop_Rows(rv, -1, -8, 0, 2.5, 0, 0, 7, 1, pool_skyworthy_shop_2, pool_skyworthy_shop_2_items)
-	Generate_Skyworthyshop_Rows(rv, 6, -14, 0, 6, 0, 0, 3, 1, pool_skyworthy_shop_2, pool_skyworthy_shop_2_items, 7)
+	Generate_Skyworthyshop_Rows(rv, 4, -8, 0, 2.5, 0, 0, 3, 1, pool_skyworthy_shop_2, pool_skyworthy_shop_2_items, 7)
 	return rv
 end
 
