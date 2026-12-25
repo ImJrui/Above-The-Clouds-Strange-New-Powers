@@ -85,6 +85,9 @@ local LOST_RECIPES_FOREST = {
     "slow_farmplot",
     "fast_farmplot",
     "tuber_tree_sapling_item",
+    "plreb_oinc_piggy_bank",
+    "seedofruin",
+    "skyworthy_shop_recipe",
 }
 
 local PIGSHOPLIST = {
